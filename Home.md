@@ -1,4 +1,4 @@
-## Welcome to the ChitChat wiki!
+## Welcome to the _ChitChat_ wiki!
 
 ### Steps for building application from scratch and deploying in to AWS
 
