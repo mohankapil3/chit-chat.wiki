@@ -1,4 +1,4 @@
-## Welcome to the _ChitChat_ wiki!
+### Welcome to the _ChitChat_ wiki!
 
 ### Tech stack
 
